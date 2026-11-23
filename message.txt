@@ -1,2 +1,1 @@
-welcome to git
-welcome to the world of version control
+welcome to github
